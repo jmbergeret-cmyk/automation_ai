@@ -8,3 +8,30 @@ Registro de ideas ya propuestas en digests anteriores, para no repetir. Una lín
 - **Fermentados / salud intestinal** (gut health +44% Tastewise 2026; kimchi mainstream en menús modernos) → topping opcional de kimchi ("Gut Boost") en ensaladas.
 - **LTO estacional con frutas/vegetales de estación** (Just Salad fall menu sep 2026 como referencia de mecánica, adaptado a primavera uruguaya) → "Ensalada de Primavera" con arándanos secos.
 - **Mediterráneo dulce-picante** (CAVA Harissa Honey Chicken Bowl ene 2026, Harissa BBQ Pita Chips jul 2026) → salsa "Harissa Honey" para wraps.
+
+## Temas ya propuestos entre 2026-08-18 y 2026-12-21 (consolidado de todas las ramas)
+
+Conteo aproximado, por palabras clave, de fechas en que apareció cada tema. No volver a proponerlos sin novedad fuerte; si la hay, marcar "actualización".
+
+| Tema | Fechas | Primera | Última |
+|---|---|---|---|
+| Porotos / legumbres / fibra | 113 | 2026-08-18 | 2026-12-21 |
+| Amargos (radicchio, radicheta) | 50 | 2026-10-16 | 2026-12-17 |
+| Hot honey / harissa / swicy / chili crisp | 43 | 2026-08-17 | 2026-12-20 |
+| Miso / umami japonés | 39 | 2026-09-13 | 2026-12-21 |
+| Porciones chicas / Mini / GLP-1 | 39 | 2026-08-19 | 2026-12-21 |
+| Sumac / tahini / dukkah | 37 | 2026-08-19 | 2026-12-19 |
+| Aderezo de yogur y hierbas (Goddess) | 33 | 2026-09-03 | 2026-12-21 |
+| Encurtidos / pickles / fermentados | 31 | 2026-08-17 | 2026-12-09 |
+| Bebidas propias / funcionales | 31 | 2026-08-18 | 2026-12-20 |
+| Platos tibios / cena | 22 | 2026-09-11 | 2026-12-16 |
+| Feta batida / cottage | 19 | 2026-08-24 | 2026-12-20 |
+| Coreano (gochujang / KBBQ) | 11 | 2026-09-08 | 2026-12-16 |
+
+Otras ya propuestas: Chivito Salad, Ingredientes a la vista, edamame, Caesar Ahumada, Power Veggie Masala, estreno digital-first, cierre dulce, Longevity Salad, Glow Salad, Bowl CDMX, curry, mango, durazno, whipped cottage, tempeh/tofu, kale/Power Greens, Niçoise, Protein Cup, terroir/miel de origen.
+
+## 2026-12-22 — Digest
+
+- **Ácido y cítrico / fattoush** (Pinterest Predicts 2027 "Tang It": búsquedas de fattoush +130%) → "Fattoush Saladbowl", LTO de verano con pepino como único insumo nuevo. Score 23.
+- **De la hoja al grano** (sweetgreen -6 pts en julio por cyclospora, CNBC 13-ago-2026; MRM Outlook 2027) → "Base a elección": verdes, mitad y mitad o quinoa. Score 21.
+- **[Actualización] Ensaladas preparadas de antemano** (Datassential 2027 vía Lentils.org; retoma "Protein Cup" del 30/8) → pote de ensalada de granos para heladera, zona WTC. Score 20.
